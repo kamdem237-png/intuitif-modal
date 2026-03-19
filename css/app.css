@@ -1,0 +1,160 @@
+*,
+::before,
+::after{
+    box-sizing: boder-box;
+    margin: 0;
+    padding: 0
+}
+
+body{
+    background-color: #f1f1f1;
+}
+
+.modal-btn{
+    padding: 10px 14px;
+    font-size: 18px;
+    margin: 100px auto;
+    display: block;
+    min-width: 150px;
+    cursor: pointer
+}
+
+.modal-container{
+    /* display: none; */
+    visibility: hidden;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    transition: visibility 0.4s;
+}
+
+.modal-container.active{
+    transition: visibility 0s;
+    /* display: block; */
+    visibility: visible
+}
+
+.modal{
+    opacity: 0;
+    width: 95%;
+    max-width: 500px;
+    min-width: 300px;
+    padding: 30px;
+    background:#fff ;
+    border-radius: 5px;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.4s ease-out
+}
+
+.modal-container.active .overlay{
+    opacity: 1;
+    transition:opacity 0.4s ease-out ;
+}
+
+
+
+.modal-container.active .modal{
+    opacity: 1;
+}
+
+.close-modal{
+    padding: 8px 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    background: #ff365e;
+    color: #fff;
+}
+
+.overlay{
+    background-color: rgb(148, 148, 148);
+    opacity: 0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transition:opacity 0.4s 0.2s ease-out ;
+
+}
+
+
+.head{
+    margin-bottom: 10px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.subtitle{
+    font-size: 16px;
+    color: #666;
+    margin-top: 10px;
+}
+
+.form-group{
+    display: flex;
+    justify-content: space-between;
+}
+.form-column{
+    margin-right: 30%;
+}
+.form-control{
+    padding: 5px;
+    align-items: center;
+    margin: 10px 0;
+}
+.btn-nav{
+    display: flex;
+    justify-content: space-between;
+}
+.btn-nav button{
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    background: #ff365e;
+    color: #fff;
+}
+.btn-nav button:hover{
+    background: #ff4369;
+}
+.btn-unique{
+    float: right;
+    
+}
+.end{
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.alert{
+    display: none;
+    color: #fe0436;
+    text-align: center;
+}
+.alert.active{
+    display: block;
+}
+
+.contrat{
+    display: none;
+    margin-left: 25%;
+    text-align: center;
+    width: 40%;
+}
+.contrat.active{
+    display: block;
+}
+

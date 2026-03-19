@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+        <title>Document</title>
+        <link rel="stylesheet" href="css/app.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    </head>
+    <body>
+        <main>
+            <button class="modal-btn modal-trigger">Commencer</button>
+
+            <!--premier modal-->
+            <div class="modal-container" id="first-modal">
+                <div class="overlay exit"></div> 
+                <div class="modal">
+                    <div class="head">
+                        <button class="close-modal">X</button>
+                        <h1>Suivi d'orientation</h1>
+                        <p class="alert"></p>
+                    </div>
+                    <div>
+                        <div class="form-control" >
+                            <label for="name_user">NOM : </label>
+                            <input type="text" name="nom" id="name_user" >
+                        </div>
+                        <div class="form-control" >
+                            <label for="surname_user">PRENOM : </label>
+                            <input type="text" name="prenom" id="surname_user" >
+                        </div>
+                        <div class="form-control">
+                            <label for="date_naissance">DATE DE NAISSANCE : </label>
+                            <input type="date" name="date" id="date_naissance" >
+                        </div>
+                    </div>
+                    <div class="btn-nav btn-unique">
+                        <button class="next">Suivant <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    
+                </div>   
+            </div> 
+
+            <!--deuxieme modal-->
+            <div class="modal-container">
+                <div class="overlay exit"></div> 
+                <div class="modal">
+                    <div class="head">
+                        <button class="close-modal">X</button>
+                        <h1 class="title">Suivi d'orientation</h1>
+                        <p class="subtitle">Choisissez vos technoligies (au moins 3)</p>
+                        <p class="alert"></p>
+                    </div>
+                    <div class="form-group">
+
+                        <div class="form-column">
+                            <div class="form-control" >
+                                <input type="checkbox" name="techno" value="java" id="check1" >
+                                <label for="check1"> Java</label>
+                            </div>
+                            <div class="form-control" >
+                                <input type="checkbox" name="techno" value="PHP" id="check2" >
+                                <label for="check2"> PHP</label>
+                            </div>
+                            <div class="form-control">
+                                <input type="checkbox" name="techno" value="Python" id="check3" >
+                                <label for="check3"> Python</label>
+                            </div>
+                        </div>
+
+                        <div class="form-column">
+                            <div class="form-control" >
+                                <input type="checkbox" name="techno" value="JavaScript" id="check4" >
+                                <label for="check4"> Javascript</label>
+                            </div>
+                            <div class="form-control" >
+                                <input type="checkbox" name="techno" value="C++" id="check5" >
+                                <label for="check5"> C++</label>
+                            </div>
+                            <div class="form-control">
+                                <input type="checkbox" name="techno" value="React js" id="check6" >
+                                <label for="check6"> React js</label>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="btn-nav">
+                        <button class="prev"><i class="fa-solid fa-arrow-left"></i> Precedent</button>
+                        <button class="next">Suivant <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    
+                </div>   
+            </div>
+            
+            <!--troisieme modal-->
+            <div class="modal-container" id="third-modal">
+                <div class="overlay exit"></div> 
+                <div class="modal">
+                    <div class="head">
+                        <button class="close-modal">X</button>
+                        <h1 class="title">Suivi d'orientation</h1>
+                        <p class="subtitle">Vos années d'experience</p>
+                        <p class="alert"></p>
+                    </div>
+                    <div>
+                        <div class="form-control" >
+                            <input type="radio" name="experience" value="0 a 1 an" id="exp1">
+                            <label for="exp1"> 0 a 1 an </label>
+                        </div>
+                        <div class="form-control" >
+                            <input type="radio" name="experience" value="2 a 3 ans" id="exp2">
+                            <label for="exp2">2 a 3 ans</label>                
+                        </div>
+                        <div class="form-control">
+                            <input type="radio" name="experience" value="+ 3 ans" id="exp3">
+                            <label for="exp3">+ 3 ans</label>
+                        </div>
+                    </div>
+                    <div class="btn-nav">
+                        <button class="prev"><i class="fa-solid fa-arrow-left"></i> Precedent</button>
+                        <button class="next">Suivant <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    
+                </div>       
+            </div>
+
+            <!--quatrieme modal-->
+            <div class="modal-container" id="fourth-modal">
+                <div class="overlay exit"></div> 
+                <div class="modal">
+                    <div class="head">
+                        <button class="close-modal">X</button>
+                        <h3 class="title">Suivi d'orientation</h3>
+                        <p class="subtitle">type de contrat</p>
+                        <p class="alert"></p>
+                    </div>
+                    <div class="form-group">
+                        <div class="form-control" >
+                            <input type="radio" name="contrat_type" value="CDI" id="contrat1">
+                            <label for="contrat1"> CDI </label>
+                        </div>
+                        <div class="form-control" >
+                            <input type="radio" name="contrat_type" value="CDD" id="contrat2">
+                            <label for="contrat2"> CDD </label>                
+                        </div>
+                    </div>
+                    <div class="end contrat">
+                        <h2>Date de fin du contrat</h2>
+                        <select name="2024" class = "date" id="select">
+                            <option value="">--Veuillez choisir une date--</option>
+                            <option value= "2027">2027</option>
+                            <option value= "2028">2028</option>
+                            <option value= "2029">2029</option>
+                            <option value= "2030">2030</option>
+                            <option value= "2031">2031</option>
+                            <option value= "2032">2032</option>
+                        </select>
+                    </div>
+                    <div class="btn-nav">
+                        <button class="prev"><i class="fa-solid fa-arrow-left"></i> Precedent</button>
+                        <button class="next">Suivant <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    
+                </div>       
+            </div>
+
+            <!--cinquieme modal-->
+            <div class="modal-container" id="end-modal">
+                <div class="overlay exit"></div> 
+                <div class="modal">
+                    <div class="head">
+                        <button class="close-modal">X</button>
+                        <h1 class="title">Suivi d'orientation</h1>
+                        <p class="end-alert"></p>
+                    </div>  
+                    <div class="end">
+                        <p>Nom & prenom: <span id="name" ></span></p>
+                        <p>Age: <span id="Age" >25</span></p>
+                        <p>Vos technologies: <span id="comp" >PHP, JavaScript, Python</span></p>
+                        <p>Vos années d'expérience: <span id="experience_year">+ 3 ans</span></p>
+                        <p>Type de contrat: <span id="contrat_end">CDI</span></p>
+                    </div>
+                    <div class="btn-nav btn-unique">
+                        <button class="finish">Terminer</button>
+                    </div>
+                    
+                </div>       
+            </div>
+        </main>
+    </body>
+    <script src="js/app.js"></script>
+</html>
